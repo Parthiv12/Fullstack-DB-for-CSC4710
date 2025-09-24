@@ -1,0 +1,40 @@
+# Node dependencies
+node_modules/
+back/node_modules/
+front/node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build output
+back/dist/
+back/build/
+front/dist/
+front/build/
+
+# Vite cache
+front/.vite/
+
+# Coverage
+coverage/
+
+# Editor/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Package lock
+back/package-lock.json
+front/package-lock.json

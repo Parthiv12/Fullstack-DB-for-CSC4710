@@ -1,0 +1,37 @@
+import React from 'react';
+import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
+import Q1 from './pages/q1';
+import Q2 from './pages/q2';
+import Q3 from './pages/q3';
+import Q4 from './pages/q4';
+import Q5 from './pages/q5';
+import Q6 from './pages/q6';
+import Q7 from './pages/q7';
+import Q8 from './pages/q8';
+import Q9 from './pages/q9';
+import Q10 from './pages/q10';
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <nav style={{ padding: 12, borderBottom: '1px solid #eee' }}>
+        {[1,2,3,4,5,6,7,8,9,10].map(n => (
+          <Link key={n} to={`/q${n}`} style={{ marginRight: 12 }}>Q{n}</Link>
+        ))}
+      </nav>
+      <Routes>
+        <Route path="/q1" element={<Q1 />} />
+        <Route path="/q2" element={<Q2 />} />
+        <Route path="/q3" element={<Q3 />} />
+        <Route path="/q4" element={<Q4 />} />
+        <Route path="/q5" element={<Q5 />} />
+        <Route path="/q6" element={<Q6 />} />
+        <Route path="/q7" element={<Q7 />} />
+        <Route path="/q8" element={<Q8 />} />
+        <Route path="/q9" element={<Q9 />} />
+        <Route path="/q10" element={<Q10 />} />
+        <Route path="*" element={<Q1 />} />
+      </Routes>
+    </BrowserRouter>
+  );
+}
